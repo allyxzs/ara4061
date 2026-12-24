@@ -1,0 +1,15 @@
+# Crystal
+/lib/
+/bin/
+.crystal/
+*.dwarf
+
+# Node
+node_modules/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
